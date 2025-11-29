@@ -1,9 +1,7 @@
 // Datafile.c
 // Ported from Datafile.cs
 
-#include "Datafile.h"
 #include "DataRecord.h"
-#include "CRC32.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

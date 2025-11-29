@@ -1,7 +1,6 @@
 // CRC32.c
 // Ported from CRC32.cs
 
-#include "CRC32.h"
 #include <stdint.h>
 
 static const uint32_t crc32_tab[256] = {

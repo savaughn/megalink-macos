@@ -1,5 +1,5 @@
 # Makefile for megalink native macOS build
-VERSION=1.0.0
+VERSION=0.1
 
 CC=clang
 CFLAGS=-Wall -Wextra -O2 -DMEGALINK_VERSION=\"$(VERSION)\"

@@ -2,7 +2,6 @@
 // Ported from DataRecord.cs
 
 #include "DataRecord.h"
-#include "CRC32.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
